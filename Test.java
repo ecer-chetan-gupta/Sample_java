@@ -2,8 +2,8 @@ public class Test {
 
   static void add(){
 
-    int a=48;
-    int b=65;
+    int a=69;
+    int b=70;
     int result = a+b;
     System.out.println("The sum is " +result);
     
